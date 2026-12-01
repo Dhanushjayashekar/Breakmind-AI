@@ -1,21 +1,40 @@
-.venv/
-__pycache__/
-.pytest_cache/
-data/
+# Environment and credentials
 .env
-
-qa-artifacts/
-.venv*/
 .env.*
 !.env.example
-*.db
-*.db-*
-*.sqlite
-*.sqlite3
+credentials.json
+secrets.json
 *.pem
 *.key
 *.p12
-.DS_Store
+
+# Python
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Databases
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# QA and testing
+qa/
+qa-artifacts/
 .coverage
 htmlcov/
-qa/
+*.log
+
+# Operating system
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
