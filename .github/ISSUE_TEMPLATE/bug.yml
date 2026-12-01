@@ -1,0 +1,19 @@
+name: Bug report
+description: Report a reproducible non-security defect
+title: '[Bug] '
+body:
+  - type: markdown
+    attributes:
+      value: Do not include secrets or security vulnerabilities. See SECURITY.md.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps and expected versus actual behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Version, operating system and Python version
+    validations:
+      required: true

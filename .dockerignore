@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!requirements.txt
+!requirements-cloud.txt
+!app.py
+!cloud.py
+!static/
+!static/**
